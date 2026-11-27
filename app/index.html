@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — Household Budget for the Rivera Family</title>
+<meta name="description" content="Hearth keeps one household's budget in the browser: income, spending by category, transactions, savings goals and monthly limits for November 2026.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">Hearth <em>·</em> Budget</a>
+    <nav aria-label="Sections">
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/categories" data-route="categories">Budgets</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+    </nav>
+    <span class="household">The Rivera Household · Nov 2026</span>
+  </div>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer>
+  <p>Hearth stores the household ledger in this browser only. Nothing leaves the device, and the site loads no files from the internet.</p>
+</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
